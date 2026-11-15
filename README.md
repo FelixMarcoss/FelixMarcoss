@@ -10,7 +10,7 @@ Desenvolvedor Júnior com foco em **Flutter e aplicações móveis**. Gosto de t
 | [MercadoApp](https://github.com/FelixMarcoss/MercadoApp) | Registra itens de notas fiscais via QR code, acompanha gastos e sincroniza compras de uma família. Depende de um backend PocketBase. | Flutter, SQLite, PocketBase |
 | [SecureStore](https://github.com/FelixMarcoss/SecureStore) | Protótipo visual de um painel de monitoramento de acesso, com linha do tempo de eventos e indicadores de risco. Usa dados simulados. | Flutter, Dart, Material |
 | [Meu Portfólio](https://github.com/FelixMarcoss/MeuPortfolio) | Site pessoal com apresentação, projeto em destaque e contatos. [Ver site](https://felixmarcoss.github.io/MeuPortfolio/). | React, Vite, CSS |
-| [Sprite Cutter](https://github.com/FelixMarcoss/RobloxSpriteCutter) | Ferramenta no navegador para recortar sprites de spritesheets, pré-visualizar animações e exportar PNGs transparentes ou arquivos ZIP. O processamento acontece localmente. | HTML, CSS, JavaScript, Canvas API |
+| [Sprite Cutter](https://github.com/FelixMarcoss/RobloxSpriteCutter) | Ferramenta no navegador para recortar spritesheets com área de captura ajustável independentemente do PNG final, pré-visualizar animações e exportar sprites transparentes. O processamento acontece localmente. | HTML, CSS, JavaScript, Canvas API |
 
 Também participei de um [experimento de comunicação LoRa com ESP32](https://github.com/FelixMarcoss/Atividade3Aero), em parceria com Samuel Froes.
 
