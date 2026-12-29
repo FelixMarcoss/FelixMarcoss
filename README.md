@@ -6,7 +6,7 @@ Desenvolvedor Júnior com foco em **Flutter e aplicações móveis**. Gosto de t
 
 | Projeto | Problema e solução | Tecnologias |
 | --- | --- | --- |
-| [Lycoris](https://github.com/FelixMarcoss/Lycoris) | Aplicativo para PC onde o usuario consegue adicionar overlay nativamente em jogos unity, tambem conhecido como Mod Menus, sistema de Hooking integrado.| C# |
+| [Lycoris](https://github.com/FelixMarcoss/Lycoris) | Aplicativo para PC onde o usuario consegue adicionar overlay nativamente em jogos unity mobile, tambem conhecido como Mod Menus, sistema de Hooking integrado.| C#, C++, C |
 | [Sentinela](https://github.com/FelixMarcoss/FlutterStoreApp) | App móvel que recebe detecções de um sistema de segurança e organiza alertas prioritários. Inclui integração por HTTP/WebSocket, modo de demonstração e testes de estado. | Flutter, Dart, Bloc, WebSocket |
 | [MercadoApp](https://github.com/FelixMarcoss/MercadoApp) | Registra itens de notas fiscais via QR code, acompanha gastos e sincroniza compras de uma família. Depende de um backend PocketBase. | Flutter, SQLite, PocketBase |
 | [SecureStore](https://github.com/FelixMarcoss/SecureStore) | Protótipo visual de um painel de monitoramento de acesso, com linha do tempo de eventos e indicadores de risco. Usa dados simulados. | Flutter, Dart, Material |
